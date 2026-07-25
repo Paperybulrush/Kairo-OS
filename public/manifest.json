@@ -1,0 +1,18 @@
+{
+  "short_name": "KAIROS",
+  "name": "KAIROS Productivity & Meal Tracker",
+  "description": "Daily productivity, fitness heatmap, timer, and macro meal tracking PWA app.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#010102",
+  "theme_color": "#5e6ad2",
+  "display": "standalone",
+  "orientation": "portrait"
+}
